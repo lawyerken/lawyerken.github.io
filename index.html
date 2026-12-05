@@ -117,15 +117,35 @@
     .ratio{grid-template-columns:1fr;}
     section.block{padding:20px 16px;}
   }
-  /* Contact & consultation */
+  /* Online booking / direct contact */
   .consult-sec{max-width:1080px;margin:0 auto 28px;padding:0 18px;}
   .consult-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 28px;box-shadow:0 6px 24px rgba(23,51,42,.06);}
   .consult-title{color:var(--navy);font-size:22px;font-weight:800;margin-bottom:8px;}
   .consult-desc{color:var(--muted);font-size:14px;margin-bottom:20px;}
-  .consult-direct{margin-top:6px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:#34413b;}
+  .consult-form{display:grid;gap:16px;}
+  .field{display:flex;flex-direction:column;gap:6px;}
+  .field label{font-size:14px;font-weight:600;color:var(--ink);}
+  .req{color:#d9534f;}
+  .field input,.field textarea{font-family:inherit;font-size:14px;color:var(--ink);padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:#fafbf8;transition:.2s;width:100%;resize:vertical;}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(191,159,95,.18);}
+  .consult-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+  .consult-submit{background:var(--navy);color:#fff;border:none;padding:12px 26px;border-radius:24px;font-size:15px;font-weight:700;cursor:pointer;transition:.2s;}
+  .consult-submit:hover{background:var(--navy2);}
+  .consult-submit:disabled{opacity:.6;cursor:not-allowed;}
+  .consult-status{font-size:14px;font-weight:600;line-height:1.5;}
+  .consult-status.ok{color:#2e7d32;}
+  .consult-status.err{color:#d9534f;}
+  .consult-direct{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:#34413b;}
   .consult-direct a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);}
   .consult-direct a:hover{color:var(--gold);border-bottom-color:var(--gold);}
   .consult-privacy{font-size:12px;color:var(--muted);margin-top:14px;}
+  /* Privacy consent */
+  .consent-row{border:1px solid var(--line);background:#fafbf8;border-radius:10px;padding:13px 15px;}
+  .consent-label{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:#34413b;line-height:1.6;cursor:pointer;}
+  .consent-label input[type=checkbox]{width:17px;height:17px;margin-top:2px;flex-shrink:0;accent-color:var(--navy);cursor:pointer;}
+  .consent-label a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.3);}
+  .consent-label a:hover{color:var(--gold);border-bottom-color:var(--gold);}
+  .consent-label.err-text{color:#d9534f;}
   /* Hero CTA, adapted from the Japanese site's consult-widget.css */
   .hj-hero-cta{
     display:inline-flex;align-items:center;gap:8px;margin-top:18px;
@@ -196,12 +216,12 @@
   <section class="block">
     <h2 class="sec">Litigation Practice Areas</h2>
     <div class="numlist">
-      <div class="item"><span class="no">01</span><h4>Processing &amp; Labor</h4><p>Processing contracts disputes, as well as labor arbitration, work-injury compensation, and contract termination.</p></div>
+      <div class="item"><span class="no">01</span><h4>Processing &amp; Labor</h4><p>Disputes over work-processing contracts, as well as labor arbitration, work-injury compensation, and contract termination.</p></div>
       <div class="item"><span class="no">02</span><h4>Real Estate &amp; Construction</h4><p>Property sale/lease, property disputes, construction contracts, payment settlement, and quality disputes.</p></div>
       <div class="item"><span class="no">03</span><h4>Contracts &amp; Debts</h4><p>Breach of civil/commercial contracts, debt recovery, private lending, and guaranty liability.</p></div>
       <div class="item"><span class="no">04</span><h4>IP &amp; Torts</h4><p>Trademark, patent, and copyright infringement litigation, trade secret protection, and unfair competition.</p></div>
       <div class="item"><span class="no">05</span><h4>Shareholder &amp; Investment Rights</h4><p>Capital contribution, profit distribution, equity transfer, governance, and shareholder interest infringement.</p></div>
-      <div class="item"><span class="no">06</span><h4>Enforcement &amp; Bankruptcy</h4><p>Enforcement of judgments, corporate bankruptcy liquidation, reorganization, and creditor's declaration.</p></div>
+      <div class="item"><span class="no">06</span><h4>Enforcement &amp; Bankruptcy</h4><p>Enforcement of judgments, corporate bankruptcy liquidation, reorganization, and the filing of claims in bankruptcy proceedings.</p></div>
     </div>
   </section>
 
@@ -282,7 +302,7 @@
   <section class="block">
     <h2 class="sec">Contact</h2>
     <div class="contact">
-      <div class="ci"><div class="l">Mobile</div><div class="v">+86 186 1620 7656</div></div>
+      <div class="ci"><div class="l">Mobile</div><div class="v">186-1620-7656</div></div>
       <div class="ci"><div class="l">Email</div><div class="v">hujian@bhslaw.cn</div></div>
     </div>
     <div class="addr">Office: 19th Floor, Tower T1, Pacific Xintiandi, 111 Ji'an Road, Huangpu District, Shanghai</div>
